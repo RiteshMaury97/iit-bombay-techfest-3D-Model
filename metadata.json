@@ -1,0 +1,8 @@
+{
+  "name": "IIT Bombay Techfest - 3D Interactive Website",
+  "description": "An immersive 3D interactive portal for IIT Bombay Techfest featuring our cyber-anime AI mascot guide named NEXA, complete with interactive real-time dialogue.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
